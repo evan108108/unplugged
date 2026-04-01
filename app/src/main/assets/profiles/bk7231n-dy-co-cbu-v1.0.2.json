@@ -1,0 +1,11 @@
+{
+  "slug": "dy-co-400a-cbu-1.0.2",
+  "device": {"manufacturer": "Generic", "name": "BK7231N DY-CO CBU v1.0.2", "key": "", "ap_ssid": "SmartLife", "profiles": [], "schemas": {"000000abcd": {"1": {"id": 1, "code": "switch_1", "type": "obj", "values": "{\"type\":\"bool\"}"}}}},
+  "profile": {
+    "name": "1.0.2 - BK7231N DY-CO",
+    "sub_name": "dy-co-400a-cbu",
+    "type": "CLASSIC",
+    "firmware": {"chip": "BK7231N", "name": "dy-co-400a-cbu", "version": "1.0.2", "sdk": "2.3.1-40.00", "key": ""},
+    "data": {"address_finish": "0x1B52F", "address_datagram": "0x00000000", "address_ssid": "0xC6A09", "address_ssid_padding": 4, "address_passwd": "0x00000000", "address_passwd_padding": 2, "address_token": "0x00000000", "address_token_padding": 0}
+  }
+}

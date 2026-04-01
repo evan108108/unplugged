@@ -1,0 +1,37 @@
+{
+  "slug": "bk7231n-common-user-config-ty-1.0.2",
+  "device": {
+    "manufacturer": "Generic",
+    "name": "BK7231N Common v1.0.2",
+    "key": "key83r5jq9qqeaxt",
+    "ap_ssid": "SmartLife",
+    "profiles": ["bk7231n_common_user_config_ty-1.0.2-sdk-2.3.1-40.00"],
+    "schemas": {
+      "000000abcd": {
+        "1": {"id": 1, "code": "switch_1", "type": "obj", "values": "{\"type\":\"bool\"}"}
+      }
+    }
+  },
+  "profile": {
+    "name": "1.0.2 - BK7231N",
+    "sub_name": "bk7231n_common_user_config_ty",
+    "type": "CLASSIC",
+    "firmware": {
+      "chip": "BK7231N",
+      "name": "bk7231n_common_user_config_ty",
+      "version": "1.0.2",
+      "sdk": "2.3.1-40.00",
+      "key": "key83r5jq9qqeaxt"
+    },
+    "data": {
+      "address_finish": "0x1B3A7",
+      "address_datagram": "0x00000000",
+      "address_ssid": "0xCC729",
+      "address_ssid_padding": 4,
+      "address_passwd": "0x00000000",
+      "address_passwd_padding": 2,
+      "address_token": "0x00000000",
+      "address_token_padding": 0
+    }
+  }
+}

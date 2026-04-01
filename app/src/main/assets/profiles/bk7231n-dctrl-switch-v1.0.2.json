@@ -1,0 +1,11 @@
+{
+  "slug": "oem-bk7231n-dctrl-switch-1.0.2",
+  "device": {"manufacturer": "Generic", "name": "BK7231N DCTRL Switch v1.0.2", "key": "", "ap_ssid": "SmartLife", "profiles": [], "schemas": {"000000abcd": {"1": {"id": 1, "code": "switch_1", "type": "obj", "values": "{\"type\":\"bool\"}"}}}},
+  "profile": {
+    "name": "1.0.2 - BK7231N DCTRL",
+    "sub_name": "oem-bk7231n-dctrl-switch",
+    "type": "CLASSIC",
+    "firmware": {"chip": "BK7231N", "name": "oem-bk7231n-dctrl-switch", "version": "1.0.2", "sdk": "2.3.1-40.00", "key": ""},
+    "data": {"address_finish": "0x1B39B", "address_datagram": "0x00000000", "address_ssid": "0xC7A35", "address_ssid_padding": 4, "address_passwd": "0x00000000", "address_passwd_padding": 2, "address_token": "0x00000000", "address_token_padding": 0}
+  }
+}

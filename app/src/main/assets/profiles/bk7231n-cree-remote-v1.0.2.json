@@ -1,0 +1,11 @@
+{
+  "slug": "oem-cree-bk7231n-ffc-online-remote-ctrl-ty-1.0.2",
+  "device": {"manufacturer": "Generic", "name": "BK7231N Cree Remote v1.0.2", "key": "", "ap_ssid": "SmartLife", "profiles": [], "schemas": {"000000abcd": {"1": {"id": 1, "code": "switch_1", "type": "obj", "values": "{\"type\":\"bool\"}"}}}},
+  "profile": {
+    "name": "1.0.2 - BK7231N Cree Remote",
+    "sub_name": "oem-cree-bk7231n-ffc-online-remote-ctrl-ty",
+    "type": "CLASSIC",
+    "firmware": {"chip": "BK7231N", "name": "oem-cree-bk7231n-ffc-online-remote-ctrl-ty", "version": "1.0.2", "sdk": "2.3.1-40.00", "key": ""},
+    "data": {"address_finish": "0x1B3FB", "address_datagram": "0x00000000", "address_ssid": "0xAC95D", "address_ssid_padding": 4, "address_passwd": "0x00000000", "address_passwd_padding": 2, "address_token": "0x00000000", "address_token_padding": 0}
+  }
+}
